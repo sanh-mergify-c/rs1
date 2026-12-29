@@ -1,0 +1,8 @@
+*.aa @sanh-mergify-c/par
+*.bb @sanh-mergify-c/nowrite
+*.cc @sanh-mergify-c/secr
+*.dd @sanhacks1
+*.ee @sanh-mergify-c/kid
+*.ff @sanh-mergify-c/readt
+*.gg @sanh-mergify-c/nope
+*.hh @sanhacks1 @sanh-mergify-c/par
